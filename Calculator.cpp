@@ -5,7 +5,13 @@ using namespace std;
 
 int main() 
 {
-    int Num1= 25, Num2 = 16;  // Variables declation and initialization
+    int Num1,Num2;  // Variables declation and initialization
+
+    cout << "Enter the first number: ";
+    cin >> Num1;
+    cout << "Enter the second number: ";
+    cin >> Num2;
+
 
 
     cout << "Addition: " << (Num1 + Num2) << endl;
